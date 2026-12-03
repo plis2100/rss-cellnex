@@ -5,8 +5,16 @@
     <link>https://www.cellnex.com/es-es/sala-de-prensa/noticias/</link>
     <description>Últimas noticias publicadas por Cellnex</description>
     <language>es</language>
-    <lastBuildDate>Sun, 29 Nov 2026 15:51:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:13:13 +0000</lastBuildDate>
     <ns0:link href="https://www.cellnex.com/es-es/sala-de-prensa/noticias/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cellnex modernizará las comunicaciones de emergencias en Andalucía</title>
+      <link>https://www.cellnex.com/es-es/noticias/cellnex-modernizara-comunicaciones-emergencias-andalucia/</link>
+      <description>Los proyectos adjudicados por el Consorcio Provincial de Bomberos de Málaga y la Policía Local de Mairena del Aljarafe permitirán actualizar sus sistemas de comunicación...</description>
+      <guid isPermaLink="true">https://www.cellnex.com/es-es/noticias/cellnex-modernizara-comunicaciones-emergencias-andalucia/</guid>
+      <category>Tecnología</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>El BEI y Cellnex firman un préstamo de €375 millones para impulsar el despliegue de infraestructuras 5G y la transición digital en Europa</title>
       <link>https://www.cellnex.com/es-es/noticias/eib-cellnex-375-million-loan-5g-infrastructure-europe/</link>
@@ -29,22 +37,6 @@
       <guid isPermaLink="true">https://www.cellnex.com/es-es/noticias/cellnex-continuidad-redes-eclipse-solar/</guid>
       <category>Events</category>
       <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cellnex impulsa su flujo de caja libre hasta los 301 millones de euros en un sólido primer semestre de 2026 y anuncia una remuneración adicional al accionista de 200 millones de euros en 2026</title>
-      <link>https://www.cellnex.com/es-es/noticias/cellnex-h1-2026-results/</link>
-      <description>Los ingresos consolidados reportados han alcanzado los 1.994 millones de euros en el período. En términos orgánicos, los ingresos han crecido un 5,0% y...</description>
-      <guid isPermaLink="true">https://www.cellnex.com/es-es/noticias/cellnex-h1-2026-results/</guid>
-      <category>Corporate</category>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El Consejo de Administración de Cellnex nombra consejera a Laura Abasolo</title>
-      <link>https://www.cellnex.com/es-es/noticias/cellnex-board-directors-appoints-laura-abasolo-director/</link>
-      <description>Laura Abasolo sustituye a Alexandra Reich Madrid, 30 de julio de 2026.- El Consejo de Administración de Cellnex ha nombrado a Laura Abasolo como...</description>
-      <guid isPermaLink="true">https://www.cellnex.com/es-es/noticias/cellnex-board-directors-appoints-laura-abasolo-director/</guid>
-      <category>Corporate</category>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
