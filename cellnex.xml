@@ -5,8 +5,24 @@
     <link>https://www.cellnex.com/es-es/sala-de-prensa/noticias/</link>
     <description>Últimas noticias publicadas por Cellnex</description>
     <language>es</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:56:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:33:50 +0000</lastBuildDate>
     <ns0:link href="https://www.cellnex.com/es-es/sala-de-prensa/noticias/" rel="self" type="application/rss+xml" />
+    <item>
+      <title>El Consejo de Administración de Cellnex aprueba un dividendo de 268,75 millones de euros</title>
+      <link>https://www.cellnex.com/es-es/noticias/cellnex-board-approves-e268-75-million-dividend/</link>
+      <description>Con este dividendo, Cellnex sigue cumpliendo los compromisos de remuneración al accionista anunciados en su Capital Markets Day de 2024. Madrid, 10 de diciembre...</description>
+      <guid isPermaLink="true">https://www.cellnex.com/es-es/noticias/cellnex-board-approves-e268-75-million-dividend/</guid>
+      <category>Corporate</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cellnex nombra a María Teresa Ballester presidenta de su Comisión de Auditoría y Gestión de Riesgos e incorpora a Laura Abasolo como nueva vocal</title>
+      <link>https://www.cellnex.com/es-es/noticias/cellnex-nombra-maria-teresa-ballester-presidenta-comision-auditoria-gestion-riesgos/</link>
+      <description>Madrid, 10 de diciembre de 2026. – El Consejo de Administración de Cellnex ha nombrado por unanimidad a la consejera independiente María Teresa Ballester presidenta...</description>
+      <guid isPermaLink="true">https://www.cellnex.com/es-es/noticias/cellnex-nombra-maria-teresa-ballester-presidenta-comision-auditoria-gestion-riesgos/</guid>
+      <category>Corporate</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Cellnex suma ocho años consecutivos en la Lista A de CDP sobre cambio climático</title>
       <link>https://www.cellnex.com/es-es/noticias/cellnex-calificacion-a-cdp-clima-octavo-ano-consecutivo/</link>
@@ -22,21 +38,6 @@
       <guid isPermaLink="true">https://www.cellnex.com/es-es/noticias/cellnex-modernizara-comunicaciones-emergencias-andalucia/</guid>
       <category>Tecnología</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El BEI y Cellnex firman un préstamo de €375 millones para impulsar el despliegue de infraestructuras 5G y la transición digital en Europa</title>
-      <link>https://www.cellnex.com/es-es/noticias/eib-cellnex-375-million-loan-5g-infrastructure-europe/</link>
-      <description>El préstamo permitirá a Cellnex movilizar una inversión total de 770 millones de euros en infraestructuras de telecomunicaciones móviles en España, Francia, Italia y Portugal....</description>
-      <guid isPermaLink="true">https://www.cellnex.com/es-es/noticias/eib-cellnex-375-million-loan-5g-infrastructure-europe/</guid>
-      <category>Corporate</category>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cellnex refuerza el área de Corporate Affairs con la incorporación de Leonor Altamira (People &amp; Culture) y la separación de las áreas de Comunicación y Asuntos Públicos</title>
-      <link>https://www.cellnex.com/es-es/noticias/cellnex-strengthens-corporate-affairs-division/</link>
-      <description>Leonor Altamira se incorporó el pasado mes de junio como directora de People &amp; Culture, aportando una visión renovada a una función determinante para la...</description>
-      <guid isPermaLink="true">https://www.cellnex.com/es-es/noticias/cellnex-strengthens-corporate-affairs-division/</guid>
-      <category>Corporate</category>
     </item>
   </channel>
 </rss>
